@@ -1,3 +1,10 @@
+---
+layout: post
+title: "Stephen Roddy"
+description: "Dr Stephen Roddy is an arts and humanities scholar and media engineer specialising in the analysis of sound and networked technologies. He has applied principles of embodied cognition to develop and evaluate novel approaches to sonification, making complex data, from urban sensor networks to virological information, interpretable through sound. His work spans sound and music computing and critical scholarship on the cultural implications of audio and music technologies. Stephen's current research focuses on computational audio analysis and sonification as analytical methods, the impact of networked AI/ML systems on creative sonic practice, and the humanistic criticism of technological culture. He holds a PhD in Engineering from Trinity College Dublin and lectures in the Department of Digital Humanities at University College Cork, where he is a member of the Radical Humanities Laboratory"
+keywords: "sonification, media engineering, stephen roddy"
+---
+
 Dr Stephen Roddy is an arts and humanities scholar and media engineer specialising in the analysis of sound and networked technologies. He has applied principles of embodied cognition to develop and evaluate novel approaches to sonification, making complex data, from urban sensor networks to virological information, interpretable through sound. His work spans sound and music computing and critical scholarship on the cultural implications of audio and music technologies. Stephen's current research focuses on computational audio analysis and sonification as analytical methods, the impact of networked AI/ML systems on creative sonic practice, and the humanistic criticism of technological culture. He holds a PhD in Engineering from Trinity College Dublin and lectures in the Department of Digital Humanities at University College Cork, where he is a member of the Radical Humanities Laboratory.
 
 ---
