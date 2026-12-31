@@ -8,7 +8,7 @@
 <li>Programme Director of the <a target="_blank" href="https://www.ucc.ie/en/cke09/">MA in Digital Arts & Humanities</a> at <a target="_blank" href="https://www.ucc.ie">UCC</a>.</li>
 <li> Member of the <a target="_blank" href="https://www.ucc.ie/en/future-humanities/">Future Humanities Institute</a> at <a target="_blank" href="https://www.ucc.ie">UCC</a>.</li>
 </ul>
-
+ 
 <p>Previous</p>
 <ul>
   <li>Assistant Professor (Digital Arts) in the <a target="_blank" href="https://www.tcd.ie/creativearts/disciplines/film/">Department of Film</a> at <a target="_blank" href="https://www.tcd.ie/">Trinity College Dublin</a>.
@@ -23,9 +23,9 @@
   <li>Postdoctoral researcher at the <a target="_blank" href="https://connectcentre.ie/news/connects-stephen-roddy-to-present-at-computer-simulated-of-musical-creativity-conference-in-ucd/">CONNECT Centre</a>, <a target="_blank" href="https://www.tcd.ie/">Trinity College Dublin</a>.
   </li>
 </ul>
-
+ 
 ---
-
+ 
 <p><strong>Full Publications</strong></p>
 <p>Journal Articles</p>
 <ul>
@@ -66,11 +66,11 @@
     <a target="_blank" href="/projects/embodied_sonification/papers/Organised Sound - Embodied Aesthetics in Auditory Display.pdf">Roddy, S., & Furlong, D. (2014). Embodied Aesthetics in Auditory Display. Organised Sound, 19(01), 70-77.</a>  
   </li>
 </ul>
-
+ 
 <p>Book Chapters</p>
 <ul>
 <li>
-<a target="_blank" href="https://www.routledge.com/Routledge-Studies-in-Innovation-Organizations-and-Technology/book-series/RIOT"> Roddy, S., & Fanning, L. (2027 - Forthcoming). Viral Intelligence: Generative AI in the Post-Neural Paradigm. Manuscript submitted for publication. In F. Tigre Moura (Ed.), Artificial Intelligence and the Abundance of Creative Content: Implications and Strategies for Creators, Industries, and Society (Routledge Studies in Innovation, Organizations and Technology). Routledge.</a>
+<a target="_blank" href="https://www.routledge.com/Routledge-Studies-in-Innovation-Organizations-and-Technology/book-series/RIOT"> Roddy, S., & Fanning, L. (Forthcoming, 2027). Viral Intelligence: Generative AI in the Post-Neural Paradigm. In F. Tigre Moura (Ed.), Artificial Intelligence and the Abundance of Creative Content: Implications and Strategies for Creators, Industries, and Society (Routledge Studies in Innovation, Organizations and Technology). Routledge.</a>
 </li>
 <li>
 <a target="_blank" href="https://doi.org/10.1007/978-3-031-89037-6_5">Roddy, S., Bridges, B. (2026). Cybernetic Resurgences: Machine Music Beyond AI Slop. In: Zagalo, N., Keller, D. (eds) Artificial Media. Springer Series on Cultural Computing. Springer, Cham.</a>
@@ -85,29 +85,29 @@
 <a target="_blank" href="/projects/other_projects/papers/Roddy Bridges Preprint.pdf">Roddy S., & Bridges B. (2018) Sound, Ecological Affordances and Embodied Mappings in Auditory Display. In: Filimowicz M., Tzankova V. (eds) New Directions in Third Wave Human-Computer Interaction: Volume 2 - Methodologies. Human–Computer Interaction Series. Springer, Cham.</a>
 </li>
 </ul>
-
+ 
 <p>Book Reviews</p>
 <ul>
-
+ 
 <li>
-  <a target="_blank" href="https://https://research.ucc.ie/en/publications/review-of-vector-media-by-leonardo-impett-and-fabian-offert-2026/">Roddy, S. (Accepted/In press). Review of Vector Media, by Leonardo Impett and Fabian Offert (2026). International Journal of Humanities and Arts Computing.</a>
+  <a target="_blank" href="https://research.ucc.ie/en/publications/review-of-vector-media-by-leonardo-impett-and-fabian-offert-2026/">Roddy, S. (Accepted/In press). Review of Vector Media, by Leonardo Impett and Fabian Offert (2026). International Journal of Humanities and Arts Computing.</a>
 </li>
 </ul>
-
+ 
 <p>Reports & Policy Documents</p>
 <ul>
   <li>
     <a target="_blank" href="https://drive.google.com/file/d/1NdHUhzr9ep8eoknvkFBfrVtR8mK_rddz/view?usp=sharing">IEEE Committee on Ethically Aligned Design for Artists. (2022) The Voice of the Artist in the Age of the Algorithm. IEEE Ethically Aligned Design Series.</a>
   </li>
 </ul>
-
+ 
 <p>Peer-reviewed Conference Proceedings</p>
-
+ 
 <i>Full Papers</i>
-
+ 
 <ul>
 <li>
-  <a target="_blank" href="https://arxiv.org/abs/2608.16498">Roddy, S. (2026). Sonifiying I²S Transport Signals to Detect Transmission Faults. In Proceedings of the 7th IEEE International Symposium on the Internet of Sounds.</a>
+  <a target="_blank" href="https://arxiv.org/abs/2608.16498">Roddy, S. (2026). Sonifying I²S Transport Signals to Detect Transmission Faults. In Proceedings of the 7th IEEE International Symposium on the Internet of Sounds.</a>
 </li>
 <li>
   <a target="_blank" href="https://research.ucc.ie/en/publications/a-roadmap-for-sonification-in-the-internet-of-sounds/">Roddy, S., Lenzi, S., Rönnberg, N., Walker, B. (2026). A Roadmap for Sonification in the Internet of Sounds. In Proceedings of the 7th IEEE International Symposium on the Internet of Sounds.</a>
@@ -143,7 +143,7 @@
     <a target="_blank" href="http://issta.ie/wp-content/uploads/ISSTC-2013-RODDY.pdf">Roddy, S., & Furlong, D. (2013). Rethinking the Transmission Medium in Live Computer Music Performance. Presented at the Irish Sound Science and Technology Convocation, Dún Laoghaire Institute of Art, Design and Technology.</a>
   </li>
 </ul>
-
+ 
 <i>Short Papers</i>
 <ul>
   <li>
@@ -168,7 +168,7 @@
     <a target="_blank" href="https://2018.xcoax.org/#perf04">Roddy (2018). Signal to Noise Loops i++ Live xCoAx 2018, Madrid.</a>
   </li>
 </ul>
-
+ 
 <i>Abstracts & Talks</i>
 <ul>
   <li>
@@ -187,43 +187,43 @@
     <a target="_blank" href="https://www.researchgate.net/publication/277310047_Sonification_and_the_Digital_Divide">Roddy, S. (2015) Sonification and the Digital Divide. Digital Materials. The National University of Ireland Galway.</a>
   </li>
 </ul>
-
+ 
 <p><strong>Culture & Technology Writing</strong></p>
 <ul>
   <li>
-    <a target="_blank" href="https://www.thewire.co.uk/issues/512">Listening in the Shadow of Palantir</a> for <a target="_blank" href="https://www.thewire.co.uk/issues/512">, <i>Against the Grain,</i> The Wire</a> October 2026.  
+    <a target="_blank" href="https://www.thewire.co.uk/issues/512">Listening After Palantir</a> for <a target="_blank" href="https://www.thewire.co.uk/issues/512"><i>Against the Grain,</i> The Wire</a> October 2026.  
   </li>
   <li>
-    <a target="_blank" href="https://doi.org/10.64628/AB.ettg4f5c7">My unsung hero of science: Frank Malina – fearless rocket engineer, groundbreaking artist and communist ‘traitor’</a> for <a target="_blank" href="https://doi.org/10.64628/AB.ettg4f5c7">The Conversation</a> January 2026.  
+    <a target="_blank" href="https://doi.org/10.64628/AB.ettg4f5c7">My unsung hero of science: Frank Malina – fearless rocket engineer, groundbreaking artist and communist ‘traitor’</a> for <a target="_blank" href="https://doi.org/10.64628/AB.ettg4f5c7">The Conversation</a> February 2026.  
   </li>
   <li>
     <a target="_blank" href="https://impakter.com/technology-trends-transforming-the-world/">Technology Trends Transforming the World</a> for <a target="_blank" href="https://impakter.com/technology-trends-transforming-the-world/">Impakter</a> January 2019.  
   </li>
 </ul>
-
+ 
 ### Interviews & Features
-
+ 
 - [How Sound Could Make Sense of Big Data — IEEE Spectrum, 2026.](https://spectrum.ieee.org/data-sonification-stephen-roddy) Interview with Dina Genkina on sonification, 6G, and the Internet of Sounds.
 - [Sonification is becoming a language for data — Sonic Field, 2026.](https://sonicfield.org/sonification-is-a-data-language) Feature on sonification, artificial intelligence, 6G, and computational listening.
 - [Stephen Roddy Takeover Show — Shush! Sounds from UCC Library, 2026.](https://soundcloud.com/shush-radio-486769527/shush-313-stephen-roddy) Conversation on research, music, teaching, and the intersections between engineering and sonic arts.
 - [Community Spotlight: Stephen Roddy — International Community for Auditory Display, 2022.](https://icad.org/cs-stephen-roddy/) Profile and interview on sonification research, creative practice, and the ICAD Best Use of Sound Award.
 - [Artificial Intelligence — Sonic Darts, Resonance 104.4FM, 2022.](https://sonicdartsshow.medium.com/sonic-darts-artificial-intelligence-93d3b20fc175) Interview on data sonification, artificial intelligence, machine learning, music, and art.
-
+ 
 ---
-
+ 
 <p><strong><strong>Musical Performances & Sound Art Installations</strong></strong></p>
-
+ 
 <p>Recent & Upcoming Performances & Installations:</p>
-
+ 
 <ul>
 <li>
     <a target="_blank" href="https://2026.xcoax.org/">Bacteriophage in Granular Waves. xCoAx 2026, Torino, July 2026.</a>
   </li>
-
+ 
   <li><a target="_blank"  href="https://www.millenniumfilm.org/event-details/the-distance-of-blue">
   Thonis-Heracleion, peaceful beneath the waves. With The Distance of Blue at Millennium Film Workshop, New York, March 2026.</a>
 </li>
-
+ 
 <li>
   <a target="_blank"  href="https://www.aisthesislab.art/?pgid=ml6vhhrh-84e528c3-6d90-443e-82a5-1e67d5f9412f">Terminus Recoded </a> at the <a target="_blank"  href="https://thewrong.org/Metatopia">The Metatopia Pavilion</a> for The Wrong Biennale. Curated by Aisthesis, February 2026.
 </li>
@@ -240,7 +240,7 @@
     <a target="_blank" href="https://www.ucc.ie/en/future-humanities/news/dr-stephen-roddys-musical-works-performed-for-alternating-current-2025.html">Signal to Noise Loops, The Good Ship Hibernia, & Dublin City noise Loops. Alternating Current Festival 2025: Urban Scores. Dublin, May 2025.</a>
   </li>
 </ul>
-
+ 
 <p>The Signal to Noise Loops Project</p>
 <ul>
   <li>
@@ -252,7 +252,7 @@
   <li >
   <a target="_blank"  href="/projects/s2nl/papers/UBMIUS_23.pdf">Signal to Noise loops V5.1, UbiMus2023 International Symposium on Ubiquitous Music, Ulster University, Derry. November 2nd-4th 2023.</a>
 </li>
-
+ 
 <li>
   <a target="_blank" href="https://imma.ie/whats-on/earth-rising/">Signal to Noise Loops v5: Breathing Space @ Earth Rising Eco Art Festival , Irish Museum of Modern Art:IMMA, 21-23 October, 2022.</a>
 </li>
@@ -290,7 +290,7 @@
     <a target="_blank" href="https://1.bp.blogspot.com/-HhZc6oL93Og/W0yMNH4jnVI/AAAAAAAAGFE/VlxW3bOMTlono3rkqbBMtE4XAxElOOgAQCLcBGAs/s1600/Sonic-Dreams-Festival-2017-final-poster-2.jpg">Noise Loops for Laptop, Improvised Electric Guitar and Dublin City Noise Level Data @ Sonic Dreams 2017, Sonic Arts Waterford, September 30th 2017.</a>
   </li>
 </ul>
-
+ 
 <p>The Body in the Machine Project</p>
 <ul>
   <li>
@@ -309,9 +309,9 @@
     <a target="_blank" href="https://58indicesonthebody.wordpress.com/2015/11/18/amaede-pinto-at-pinault-foundation-punta-della-dogana-venice/">Jean Luc Nancy Indices 21 7 and 3</a> <a target="_blank" href="https://58indicesonthebody.wordpress.com/2015/11/18/amaede-pinto-at-pinault-foundation-punta-della-dogana-venice/">w/AMAE/De Pinto and Jean Luc Nancy @ Helicotrema Recorded Audio Festival, Pinault Foundation, Punta Della Dogana/Palazzo Grassi, November 4th 2015.</a>
   </li>
 </ul>
-
+ 
 <p>The Leviathan Project</p>
-
+ 
 <ul>
   <li>
     <a target="_blank" href="https://cinema.nmartproject.net/hyper-h-03/#">Thonis-Heracleion, peaceful beneath the waves. Sound of the Anthropocene. Alphabet Art Center. The New Museum of Networked Art.Cologne, Germany. July 13th - August 30th 2024.</a>
@@ -320,9 +320,9 @@
     <a target="_blank" href="https://drive.google.com/file/d/1R-xlfXewd59_RpPh-iD3x7YMUbsCtNYg/view?usp=sharing"> Thonis-Heracleion, peaceful beneath the waves @ the Leviathan Album Launch, the Radical Humanities Laboratory, October 6th 2023.</a>
   </li>
 </ul>
-
+ 
 <p>The Zones Project</p>
-
+ 
 <ul>
   <li>
     <a target="_blank" href="https://www.ulster.ac.uk/conference/digital-empathy">Zones 1.5 w/Alan Dormer @ The International Digital Empathy Workshop @ Ulster University October 31st 2016.</a>
@@ -331,7 +331,7 @@
     <a target="_blank" href="http://issta.ie/isstc-2016/">Zones 1 w/Alan Dormer @ Irish Sound Science and Technology Convocation @ Ulster University September 7th-9th 2016.</a>
   </li>
 </ul>
-
+ 
 <p>Music Composition for Dance & Stage</p>
 <ul>
   <li>
@@ -356,7 +356,7 @@
     <a target="_blank" href="http://www.birrtheatre.com/dance">Pinocchio - Dance of the Long Nose w/ Legitimate Bodies Dance Company w/Cristina Golletti & Nick Bryson @ Birr Theatre & Arts Centre 2009.</a>
   </li>
 </ul>  
-
+ 
 <p>The Human Cost Project</p>
 <ul>
   <li>
@@ -383,9 +383,9 @@
   <li>
     <a target="_blank" href="http://issta.ie/index.php/isstc/isstc-2014/">Idle Hands- A 31-Part Exploration Of Irish Unemployment From 1983 - 2014 In G Major @ Irish Sound Signal and Technology Convocation @ NUI Maynooth, Ireland August 2014.</a>
   </li>
-
+ 
 </ul>
-
+ 
 <p>Fixed-Media & Generative Music Installations</p>
 <ul>
   <li>
@@ -398,7 +398,7 @@
     <a target="_blank" href="http://www.sonoritiesfestival.co.uk/images/Sonorities2016_Programme.pdf">Symmetric Relations and Hidden Rotations @ Sonorities Festival of Contemporary Music @ Belfast November 24-26 2016.</a>
   </li>
 </ul>
-
+ 
 <p><strong>Other/Earlier Projects</strong></p>
 <ul>
   <li>Public Demonstration of Gestural Control System for UAV (Drone) Flight Trinity College Dublin Open Day 2019.</li>
@@ -416,9 +416,9 @@
     <a target="_blank" href="http://www.dmarc.ie/">Fúsball @ DMARC, University of Limerick, 2009.</a>
   </li>
 </ul>
-
+ 
 <p><strong>Discography</strong></p>
-
+ 
 <p>Label Releases</p>
 <ul>
   <li>
@@ -440,7 +440,7 @@
     <a target="_blank" href="images/brl.png">2019. Der Kardinal featured on Dead Leaves - Charity Compilation (Out of Print). By Brutal Resonance.</a>
   </li>
 </ul>
-
+ 
 <p>Independent Releases</p>
 <ul>
   <li> <a target="_blank" href="https://stephenroddy.bandcamp.com/album/signal-to-noise-loops-2">Signal to Noise Loops (2023) is a series of human-machine collaborations made possible through cybernetic musical systems that unite human performance and composition with techniques and technologies from artificial intelligence, machine learning, and the internet of things.</a> </li>
@@ -478,19 +478,41 @@
     <a target="_blank" href="https://stephenroddy.bandcamp.com/album/alethia">Alethia (2013) Melodic guitar driven and electronic pieces. 11-track album.</a>
   </li>
 </ul>
-
+ 
 <p>Available on: <a target="_blank" href="https://stephenroddy.bandcamp.com/">Bandcamp</a> | <a target="_blank" href="https://open.spotify.com/artist/6FZOlLhsey17jwrTGBV07c">Spotify</a> | <a target="_blank" href="https://itunes.apple.com/us/artist/stephen-roddy/id1105554061">Apple Music</a> | <a target="_blank" href="https://play.google.com/store/music/artist/Stephen_Roddy?id=Aih2l4nvz4c2etfb42wzvfkmwhm">Google Play</a> | <a target="_blank" href="https://www.amazon.com/s/ref=ntt_srch_drd_B01EJ9KE26?ie=UTF8&amp;field-keywords=Stephen%20Roddy&amp;index=digital-music&amp;search-type=ss">Amazon</a> | <a target="_blank" href="http://www.deezer.com/us/artist/10217120">Deezer</a> | <a target="_blank" href="https://listen.tidal.com/artist/7765412">Tidal</a></p>
+ 
+---
+ 
+<p><strong>Leadership & Service</strong></p>
+<ul>
+  <li>
+    <a target="_blank" href="https://internetofsounds2026.ieee-internetofsounds.org/satellite-events">Organiser, with Sara Lenzi, Niklas Rönnberg and Bruce Walker. 1st IEEE International Workshop on Sonification for the Internet of Sounds, Cannes, October 2026.</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://sample-studios.com/events/digital-art/">Co-chair, with James O'Sullivan, Aoibhie McCarthy and Emer Yip. 3rd Symposium on Digital Art in Ireland, University College Cork, April 2026.</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://doi.org/10.1109/IS264627.2025">Co-organiser and Papers Track Co-Chair. 6th IEEE International Symposium on the Internet of Sounds, L'Aquila, October 2025.</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://hdl.handle.net/1853/79980">Co-organiser, Papers Track Co-Chair and co-editor of the proceedings. AM.ICAD 2025, the joint Audio Mostly and International Conference on Auditory Display, Coimbra, 2025.</a>
+  </li>
+</ul>
+ 
+---
+ 
 <p><strong>Funding and Awards</strong></p>
 <ul>
+  <li>Enterprise Ireland, ERC preparation support, 2026.</li>
   <li>Irish Research Council Government of Ireland Postdoctoral Research Fellowship 2017-2019.</li>
   <li><a target="_blank" href ="https://drive.google.com/file/d/1hcDrbxGJzjdk9MkYd95cQ9aQaEd3tudy/view?usp=sharing"> Best use of Sound in a Concert Piece or Demonstration, The International Community for Auditory Display 27th International Conference on Auditory Display 2022.</a></li>
   <li>Trinity College Dublin Postgraduate Research Studentship 2012-2015. </li>
   <li>Trinity College Dublin Travel Grant 2015</li>
   <li>Trinity College Dublin Postgraduate Travel Grant 2013.</li>
 </ul>
-
+ 
 ---
-
+ 
 <p><strong>Invited Talks & Panels</strong></p>
 <ul>
 <li>
@@ -540,7 +562,7 @@
     <a target="_blank" href="https://www.tcd.ie/creative-arts/atrl/">Sonification, Soundart & IoT @ The Arts and Technology Research Lab, Trinity College Dublin, December 12th 2016.</a>
   </li>
 </ul>
-
+ 
 <h4>Seminars</h4>
 <ul>
   <li>
@@ -556,7 +578,7 @@
     <a target="_blank" href="https://www.tcd.ie/eleceng/mmt/">Csound & Synthesis, 2013 @Music and Media Technologies, Trinity College Dublin.</a>
   </li>
 </ul>
-
+ 
 <p><strong>Professional Memberships</strong></p>
 <p>Current</p>
 <ul>
@@ -568,7 +590,7 @@
   <li>Member of the <a target="_blank" href="https://ubimus2024.fah.usj.edu.mo/">Ubiquitous Music Group</a>.</li>
   <li>Member of the <a target="_blank" href="https://imro.ie/">Irish Music Rights Organisation</a>.</li>
 </ul>
-
+ 
 <p>Previous</p>
 <ul>
   <li>Member of the <a target="_blank" href="https://ethicsinaction.ieee.org/">IEEE cmte. for Ethically Aligned Design in the Arts.</a> </li>
@@ -578,11 +600,11 @@
   <li>Board member for the <a target="_blank" href="http://www.interferencejournal.org/">Interference Journal</a> 2018-2019.
   </li>
 </ul>
-
+ 
 ---
-
+ 
 <p><strong>Media Coverage</strong></p>
-
+ 
 <p>Reviews & Coverage Online</p>
 <ul>
 <li><a target = "_blank" href = "https://researchmusic.blog/p/interim-report-2025">Research Music: Interim Report- Stephen Roddy - Corpus/Mimesis Review.</a></li>  
@@ -592,7 +614,6 @@
 <li><a target = "_blank" href = "https://electronica.org.uk/frequencystate/stephen-roddy-21-7-3-experimental-ambient-composition-featuring-jean-luc-nancy/">Frequency State at electronica.org.uk: Stephen Roddy – 21, 7 & 3: Experimental Ambient Composition Featuring Jean-Luc Nancy.</a></li>
 <li><a target = "_blank" href = "https://acloserlisten.com/2025/03/18/acl-2025-spring-music-preview-experimental/">A Closer Listen: Spring Music Preview 2025: Experimental.</a></li>
 <li><a target="_blank" href="https://industrialcomplexx.com/stephen-roddy-corpus-mimesis-fiadh-productions/">Industrial Complexx: Stephen Roddy - Corpus/Mimesis.</a></li>
-<li><a target = "_blank" href = "https://acloserlisten.com/2025/03/18/acl-2025-spring-music-preview-experimental/"> A Closer Listen: Spring Music Preview 2025: Experimental.</a></li>
 <li><a target = "_blank" href ="https://nialler9.com/new-releases-out-today-lankum-ae-mak-o-burial-holly-munro-more/">Nialler9: New releases out today: Lankum, Hazey Haze & mankyy, The Mary Wallopers, AE MAK, O, Burial & more.</a> 
 </li>
   <li>
@@ -641,7 +662,7 @@
   <li>
     <a target="_blank" href="https://www.brutalresonance.com/feature/whats-in-our-inbox-77/">Brutal Resonance: Darkness Visible.</a>
   </li>
-  <li><a target="_blank" href="https://visualatelier8.com/stephen-roddy-61years/">Visual Ateiler 8: 61Years.</a></li>
+  <li><a target="_blank" href="https://visualatelier8.com/stephen-roddy-61years/">Visual Atelier 8: 61Years.</a></li>
   <li>
     <a target="_blank" href="https://undergroundnproud.com/2022/02/16/stephen-roddy-new-ep-darkness-visible/">Underground N' Proud: Darkness Visible.</a>.
   </li>
@@ -724,7 +745,7 @@
     <a target="_blank" href="https://metaphoricalboat.blogspot.com/2014/09/line-in-life-and-death-of-terminus.html">The Metaphorical Boat: Terminus Abruptus</a>.
   </li>
 </ul>
-
+ 
 <p>Radio</p>
 <ul>
   <li><a target="_blank" href="https://radiokapital.pl/shows/zaduma/17-55/"> 21, 7 & 3. Zaduma. A quiet Radio Broadcast #17, Radio Kapitał, Poland, 6th September 2026.</a>
@@ -740,7 +761,7 @@
   <li><a target="_blank" href="https://www.mixcloud.com/DublinDigitalRadio/no-place-like-drone-041023-lowercase-laments/">Leviathan. No Place Like Drone, Dublin Digital Radio, October 5th 2023.</a>
   </li>
   <li><a target="_blank" href="https://whatsthiscalled.net/2023/09/30/30-september-2023/">What’s This Called?, KFFP-LP FM 90.3 Portland Oregon, September 30th 2023.</a></li>
-  <li><a target="_blank" href="https://www.mixcloud.com/brainvoyager/brainvoyager-electronic-fusion-419-16-september-2023/?fbclid=IwAR1wzAPXZNaeH7WJ4vukHNct-6SVC_SyYWHGdwbbasbU57R8fCN86ppCApU">Piteraq Over Tasiilaq. Brainvoyager Electronic Fusion Episode #419, Modul303, SCIFI.radio & Radio Dark Tunnel 16-17 Septtember 2023</a>
+  <li><a target="_blank" href="https://www.mixcloud.com/brainvoyager/brainvoyager-electronic-fusion-419-16-september-2023/?fbclid=IwAR1wzAPXZNaeH7WJ4vukHNct-6SVC_SyYWHGdwbbasbU57R8fCN86ppCApU">Piteraq Over Tasiilaq. Brainvoyager Electronic Fusion Episode #419, Modul303, SCIFI.radio & Radio Dark Tunnel 16-17 September 2023</a>
   </li>
   <li><a target="_blank" href="https://spinitron.com/WRUW/pl/17998423/Popular-Culture-Process-Filter">Leviathan. Popular Culture Process Filter w/ Chuck Nicklow. WRUW FM 91.1 Cleveland, 11th October 2023.</a>
   </li>
@@ -772,14 +793,16 @@
   </li>
   <li><a target="_blank" href="http://www.rte.ie/radio1/arena/programmes/2016/0405/779721-arena-tuesday-5-april-2016/?clipid=2150076">Excerpts from Fógraim/I Proclaim - Arena Tuesday 5 April 2016 - Arena - RTÉ 1.</a>
   </li>
-  <li><a target="_blank" href="http://www.rte.ie/radio1/arena/programmes/2016/0405/779721-arena-tuesday-5-april-2016/?clipid=2150076">Fógraim/I Proclaim - RTÉ 1.</a><a target="_blank" href="https://www.facebook.com/glormundo/posts/868313836667030">The Good Ship Hibernia and the Hole in the Bottom of the World - Glór Mundo 27th September 2017 - Glór Mundo - 93.7fm.</a>
+  <li><a target="_blank" href="http://www.rte.ie/radio1/arena/programmes/2016/0405/779721-arena-tuesday-5-april-2016/?clipid=2150076">Fógraim/I Proclaim - RTÉ 1.</a>
+  </li>
+  <li><a target="_blank" href="https://www.facebook.com/glormundo/posts/868313836667030">The Good Ship Hibernia and the Hole in the Bottom of the World - Glór Mundo 27th September 2017 - Glór Mundo - 93.7fm.</a>
   </li>
   <li><a target="_blank" href="https://www.facebook.com/GlorMundO/posts/868313836667030">Cellular Storm [Excerpt] & The Good Ship Hibernia and the Hole in the Bottom of the World - Glór Mundo 29th September 2017 - Glór Mundo - 93.7fm.</a>
   </li>
   <li><a target="_blank" href="http://www.facebook.com/GlorMundO/posts/872771719554575">Sketch 2, Improvised Guitar Take 1 - Glór Mundo 4th October 2017 - Glór Mundo - 93.7fm.</a>
   </li>
 </ul>
-
+ 
 <p>Newsprint</p>
 <ul>
   <li>
@@ -798,5 +821,5 @@
     <a target="_blank" href="https://www.tn2magazine.ie/embodied-review/">TN2 (Collaborative Project)</a>
   </li>
 </ul>
-
+ 
 ___

@@ -1,7 +1,7 @@
 ---
 layout: default
 description: "Dr Stephen Roddy is an interdisciplinary scholar, media engineer and experimental music composer specialising in the analysis of sound, music and technology. He has drawn on embodied cognition and music composition to develop and evaluate novel approaches to sonification, examining how complex data, from urban sensor networks to virological information, can be represented and interpreted through sound. His work spans sound and music computing and critical scholarship on the cultural implications of audio and music technologies. Stephen's current research focuses on computational audio analysis and sonification as analytical methods, the impact of networked AI/ML systems on creative sonic practice, and the humanistic criticism of technological culture. He holds a PhD in Engineering from Trinity College Dublin and lectures in the Department of Digital Humanities at University College Cork, where he is a member of the Radical Humanities Laboratory."
-keywords: "sonification, media engineering, stephen roddy"
+keywords: "sonification, media engineering, generative music, post-neural generative systems, stephen roddy"
 ---
 ### Biography
 
@@ -9,17 +9,39 @@ Dr Stephen Roddy is an interdisciplinary scholar, media engineer and experimenta
 
 ---
 
+### Current Project
+
+- **Post-neural Generative Systems.** Generative music without neural network based AI/ML, using viral genomes and simulated virus–host dynamics. It builds on the virology sonification research published in [Leonardo](https://doi.org/10.1162/LEON.a.2583) and the composition *Bacteriophage in Granular Waves*.
+
 ### Featured Research
 
-- [Internet of Sounds sonification system — IEEE Communications Magazine](https://doi.org/10.1109/MCOM.001.2400154)
+- [Soil-moisture sonification for manual irrigation — Cambridge Prisms: Water, 2026](https://doi.org/10.1017/wat.2026.10033)
+- [Synthetic virology data sonification — Leonardo, 2026](https://doi.org/10.1162/LEON.a.2583)
 - [On-device sonification for soil moisture monitoring — IEEE IoS 2025](https://doi.org/10.1109/IS264627.2025.11284675)
-- [Synthetic virology data sonification — Leonardo](https://doi.org/10.1162/LEON.a.2583)
+- [Internet of Sounds sonification system — IEEE Communications Magazine, 2024](https://doi.org/10.1109/MCOM.001.2400154)
 
 View [Full Publications](/research/research)
 
+### Leadership
+
+- [1st IEEE International Workshop on Sonification for the Internet of Sounds — Cannes, October 2026.](https://internetofsounds2026.ieee-internetofsounds.org/satellite-events) Organiser, with Sara Lenzi, Niklas Rönnberg and Bruce Walker.
+- [6th IEEE International Symposium on the Internet of Sounds — L'Aquila, October 2025.](https://doi.org/10.1109/IS264627.2025) Co-organiser and Papers Track Co-Chair.
+- [AM.ICAD 2025, the joint Audio Mostly and International Conference on Auditory Display — Coimbra, 2025.](https://hdl.handle.net/1853/79980) Co-organiser, Papers Track Co-Chair and co-editor of the proceedings.
+
+### Funding & Awards
+
+- Enterprise Ireland, ERC preparation support, 2026.
+- [Best Use of Sound Award — International Conference on Auditory Display, 2022.](https://icad.org/cs-stephen-roddy/)
+- Government of Ireland Postdoctoral Fellowship, Irish Research Council, 2017–2019.
+
+### Writing
+
+- [Against the Grain: Listening After Palantir — The Wire, October 2026.](https://www.thewire.co.uk/in-writing/collateral-damage/against-the-grain-listening-after-palantir) Essay on machine listening and sonic surveillance.
+- [My unsung hero of science: Frank Malina – fearless rocket engineer, groundbreaking artist and communist ‘traitor’ — The Conversation, February 2026.](https://doi.org/10.64628/AB.ettg4f5c7) Article on the rocket pioneer, kinetic artist and founder of Leonardo.
+
 ### Interviews & Features
 
-- [How Sound Could Make Sense of Big Data — IEEE Spectrum, 2026.](https://spectrum.ieee.org/data-sonification-stephen-roddy) Interview with Dina Genkina on sonification for complex netowrk data.
+- [How Sound Could Make Sense of Big Data — IEEE Spectrum, 2026.](https://spectrum.ieee.org/data-sonification-stephen-roddy) Interview with Dina Genkina on sonification for complex network data.
 - [Sonification is becoming a language for data — Sonic Field, 2026.](https://sonicfield.org/sonification-is-a-data-language) Feature on sonification, artificial intelligence, 6G, and computational listening.
 - [Stephen Roddy Takeover Show — Shush! Sounds from UCC Library, 2026.](https://soundcloud.com/shush-radio-486769527/shush-313-stephen-roddy) Conversation on research, music, teaching, and the intersections between engineering and sonic arts.
 - [Community Spotlight: Stephen Roddy — International Community for Auditory Display, 2022.](https://icad.org/cs-stephen-roddy/) Profile and interview on sonification research, creative practice, and the ICAD Best Use of Sound Award.
